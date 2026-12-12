@@ -1,0 +1,91 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "beforeAll",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "checkChangeOwner",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "checkInitialOwner",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"tests/owner_test.sol": "OwnerTest"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/2_Owner.sol": {
+			"keccak256": "0x072df1245681a805f673875fa3dfaf38cd5e37c49625fa19aab1761a66c11fe8",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://34809dd07b27dcf9fbf1a9eb20bc668447faae5ee58567351067c4f8b06bac94",
+				"dweb:/ipfs/QmQSMr8jWFx7xA8T1ZADVd9NfzfKQ7fthkC4yZHamTWJZR"
+			]
+		},
+		"hardhat/console.sol": {
+			"keccak256": "0x380d812bc9d8db6357ab21af55a2a89d066416a0a02323b7ef8367ee87b5840d",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://67b313f5e4e738a30cfc6cf10097cb726be412718a502350039aeef91c80b609",
+				"dweb:/ipfs/QmcA1Laa1pBXHvehUEYjovThsLtKHqmg7QxzU2GmnMJN4W"
+			]
+		},
+		"remix_tests.sol": {
+			"keccak256": "0xe2783cdc204cba8c72494119339f1d90f9022b15d6c718c668b7f097d8e29787",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://bb6a22e64c7f16bcaab63b1c1a1b269d5be8a6d37bdd9dec1718477ab916b18e",
+				"dweb:/ipfs/QmdkW1tT5iadBvaHMCoskhDGZKnfdg8o1D9CcoQYtdJet7"
+			]
+		},
+		"tests/owner_test.sol": {
+			"keccak256": "0xe817dcb6dea22229a86a64c4f22077d1553d4cb4346629781723e9a761cfb713",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://53ec187dfe91e21d2b81fa5d0104ef0481ae7feb77deb5af7342d8ce4a5b7b4b",
+				"dweb:/ipfs/QmSmysHf2QuRaz2LvZMdgZY9ReroRbiCLonGsVViZJDdf6"
+			]
+		}
+	},
+	"version": 1
+}

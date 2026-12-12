@@ -1,0 +1,4 @@
+{
+  "hardhat@3.25.0/console.sol": ".deps/npm/hardhat@3.25.0/console.sol",
+  "contracts@0.4.0/VendingMachine.sol": ".deps/npm/contracts@0.4.0/VendingMachine.sol"
+}
